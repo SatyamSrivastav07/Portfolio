@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Satyam Srivastav portfolio</title>
+  <desc id="desc">Software Engineer and Full Stack Developer</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#05080d"/><stop offset="1" stop-color="#0c1726"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#5b8cff" stop-opacity=".42"/><stop offset="1" stop-color="#5b8cff" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse"><path d="M64 0H0V64" fill="none" stroke="#83a8cf" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <circle cx="1030" cy="110" r="420" fill="url(#glow)"/>
+  <text x="84" y="110" fill="#41e6d2" font-family="monospace" font-size="20" letter-spacing="4">SOFTWARE ENGINEER · INDIA</text>
+  <text x="76" y="310" fill="#f3f6fb" font-family="Arial, sans-serif" font-size="104" font-weight="700" letter-spacing="-5">Satyam</text>
+  <text x="76" y="408" fill="none" stroke="#aab8cb" stroke-width="2" font-family="Arial, sans-serif" font-size="104" font-weight="700" letter-spacing="-5">Srivastav</text>
+  <text x="84" y="500" fill="#aab8cb" font-family="Arial, sans-serif" font-size="28">Full Stack · Backend · React · Node.js · MongoDB</text>
+  <circle cx="1090" cy="530" r="36" fill="none" stroke="#41e6d2" stroke-width="2"/><text x="1090" y="539" text-anchor="middle" fill="#41e6d2" font-family="Arial" font-weight="700" font-size="22">SS</text>
+</svg>
