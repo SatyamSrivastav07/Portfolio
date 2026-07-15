@@ -34,11 +34,12 @@ export function Counter({ value, suffix = '' }) {
 }
 
 export function BrowserMockup({ project }) {
+  const screenshot = project.images?.[0];
   return <div className={`browser-mockup mock-${project.id}`} style={{ '--accent': project.accent }}>
     <div className="browser-bar"><i /><i /><i /><span>{project.id}.app</span></div>
-    <div className="mock-body">
+    {screenshot ? <div className="project-screenshot"><img src={screenshot.src} alt={screenshot.alt} loading="lazy" decoding="async" /></div> : <div className="mock-body">
       <div className="mock-sidebar"><b>{project.title.slice(0, 1)}</b>{[1,2,3,4].map(i => <i key={i} />)}</div>
       <div className="mock-content"><small>LIVE SYSTEM</small><h4>{project.title}</h4><div className="mock-chart">{[38,62,48,78,54,88,65].map((h,i)=><i key={i} style={{height: `${h}%`}} />)}</div><div className="mock-row"><span/><span/><span/></div></div>
-    </div>
+    </div>}
   </div>;
 }

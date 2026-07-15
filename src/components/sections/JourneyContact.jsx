@@ -4,11 +4,15 @@ import { useState } from 'react';
 import { achievements } from '../../data/achievements';
 import { education, exploring, personalInfo } from '../../data/portfolioData';
 import { MagneticButton, SectionTitle } from '../common/UI';
+import footballTeam from '../../assets/images/football/footballTeam.jpeg';
+import captainTrophy from '../../assets/images/football/captain-trophy.png';
+import matchAction from '../../assets/images/football/match-action.jpg';
 
 export function Leadership() {
   const [all,setAll]=useState(false); const shown=all?achievements:achievements.slice(-6);
   return <section id="journey" className="content-section section-shell leadership-section"><div className="pitch-lines" aria-hidden="true"><i/><i/><i/><i/></div><SectionTitle eyebrow="07 · Captaincy" title="Leadership beyond the codebase."/>
     <div className="leadership-layout"><div><div className="captain-badge"><span>C</span><div><small>CAPTAIN</small><b>FC KIET</b></div></div><p className="large-copy">Football has shaped my approach to teamwork, discipline, accountability and decision-making.</p><p>As Captain of the FC KIET Football Team, I coordinated players, supported team preparation and performed under competitive pressure.</p><ul><li>Represented at State Level football competitions</li><li>Led teams across multiple college tournaments</li><li>Developed communication and decisions under pressure</li><li>Balanced academics, development, DSA and sport</li></ul></div><div className="formation" aria-hidden="true">{[1,2,3,4,5,6,7,8,9,10,11].map((n,i)=><motion.i key={n} initial={{scale:0}} whileInView={{scale:1}} viewport={{once:true}} transition={{delay:i*.06}}><span>{n}</span></motion.i>)}</div></div>
+    <div className="football-gallery" aria-label="FC KIET football highlights"><figure className="football-team"><img src={footballTeam} alt="FC KIET football team and tournament moments" loading="lazy" decoding="async"/><figcaption>FC KIET · Team</figcaption></figure><figure><img src={captainTrophy} alt="FC KIET players celebrating with a trophy" loading="lazy" decoding="async"/><figcaption>Built together · Earned together</figcaption></figure><figure><img src={matchAction} alt="Satyam Srivastav in football match action" loading="lazy" decoding="async"/><figcaption>Match day </figcaption></figure></div>
     <div className="trophy-head"><div><span>Trophy wall</span><h3>Built together. Earned together.</h3></div><button onClick={()=>setAll(!all)} aria-expanded={all}>{all?'Show highlights':'View all achievements'}</button></div>
     <motion.div className="trophy-wall" layout>{shown.map((a,i)=><motion.article layout key={`${a.event}-${a.year}`} initial={{opacity:0,scale:.9}} animate={{opacity:1,scale:1}} transition={{delay:i*.035}}><Trophy/><small>{a.year}</small><h4>{a.event}</h4><p>{a.result}</p></motion.article>)}</motion.div>
   </section>;

@@ -1,48 +1,56 @@
-%PDF-1.3
+%PDF-1.5
 %‚„œ”
 1 0 obj
 <<
-/Names 2 0 R
-/OpenAction 64 0 R
-/Outlines 65 0 R
-/PageMode /UseOutlines
-/Pages 19 0 R
-/Type /Catalog
+/Producer (pdfTeX\0551\05640\05627)
+/Author ()
+/CreationDate (D\07220260715112911Z)
+/Creator (LaTeX with hyperref)
+/Keywords ()
+/ModDate (D\07220260715112911Z)
+/PTEX.Fullbanner (This is pdfTeX\054 Version 3\056141592653\0552\0566\0551\05640\05627 \050TeX Live 2025\051 kpathsea version 6\0564\0561)
+/Subject ()
+/Title ()
+/Trapped (\057False)
 >>
 endobj
 2 0 obj
 <<
-/Dests 3 0 R
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
 >>
 endobj
 3 0 obj
 <<
-/Kids [ 4 0 R 62 0 R ]
-/Limits [ (Doc\055Start) (section\0565) ]
+/Type /Catalog
+/Pages 2 0 R
 >>
 endobj
 4 0 obj
 <<
-/Limits [ (Doc\055Start) (section\0564) ]
-/Names [ (Doc\055Start) 5 0 R (page\0561) 57 0 R (section\0561) 58 0 R (section\0562) 59 0 R (section\0563) 60 0 R (section\0564) 61 0 R ]
+/Annots [ 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R ]
+/Contents 16 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 17 0 R
+/F2 18 0 R
+/F41 19 0 R
+/F43 24 0 R
+/F49 29 0 R
+/F57 34 0 R
+/F58 39 0 R
+/F60 44 0 R
+/F61 50 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Type /Page
+/Parent 2 0 R
 >>
 endobj
 5 0 obj
-<<
-/D [ 6 0 R /XYZ 36 770.4 null ]
->>
-endobj
-6 0 obj
-<<
-/Annots [ 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R 17 0 R ]
-/Contents 18 0 R
-/MediaBox [ 0 0 612 792 ]
-/Parent 19 0 R
-/Resources 20 0 R
-/Type /Page
->>
-endobj
-7 0 obj
 <<
 /A <<
 /S /URI
@@ -57,7 +65,7 @@ endobj
 /Type /Annot
 >>
 endobj
-8 0 obj
+6 0 obj
 <<
 /A <<
 /S /URI
@@ -72,7 +80,7 @@ endobj
 /Type /Annot
 >>
 endobj
-9 0 obj
+7 0 obj
 <<
 /A <<
 /S /URI
@@ -87,7 +95,7 @@ endobj
 /Type /Annot
 >>
 endobj
-10 0 obj
+8 0 obj
 <<
 /A <<
 /S /URI
@@ -102,7 +110,7 @@ endobj
 /Type /Annot
 >>
 endobj
-11 0 obj
+9 0 obj
 <<
 /A <<
 /S /URI
@@ -117,7 +125,7 @@ endobj
 /Type /Annot
 >>
 endobj
-12 0 obj
+10 0 obj
 <<
 /A <<
 /S /URI
@@ -132,7 +140,7 @@ endobj
 /Type /Annot
 >>
 endobj
-13 0 obj
+11 0 obj
 <<
 /A <<
 /S /URI
@@ -147,7 +155,7 @@ endobj
 /Type /Annot
 >>
 endobj
-14 0 obj
+12 0 obj
 <<
 /A <<
 /S /URI
@@ -162,7 +170,7 @@ endobj
 /Type /Annot
 >>
 endobj
-15 0 obj
+13 0 obj
 <<
 /A <<
 /S /URI
@@ -177,7 +185,7 @@ endobj
 /Type /Annot
 >>
 endobj
-16 0 obj
+14 0 obj
 <<
 /A <<
 /S /URI
@@ -192,7 +200,7 @@ endobj
 /Type /Annot
 >>
 endobj
-17 0 obj
+15 0 obj
 <<
 /A <<
 /S /URI
@@ -207,421 +215,213 @@ endobj
 /Type /Annot
 >>
 endobj
-18 0 obj
+16 0 obj
 <<
-/Length 8886
+/Length 7646
 >>
 stream
-0 g
-0 G
-0 g
-0 G
-0 g
-0 G
-0 g
-0 G
-0 g
-0 G
+q
+0 g 0 G
+0 g 0 G
+0 g 0 G
+0 g 0 G
+0 g 0 G
 BT
-/F43 24.7871 Tf
-196.855 753.462 Td
-[ (Sa) 67 (ty) 66 (am) -377 (S) -1 (riv) 89 (ast) 67 (a) 89 (v) ] TJ
-/F41 10.9091 Tf
-7.206 -16.538 Td
-[ (Soft) 28 (w) 28 (are) -334 (Engineer) -333 (\174) -333 (F) 83 (ull) -333 (Stac) 28 (k) -334 (Dev) 28 (elop) -28 (er) ] TJ
--89.688 -16.538 Td
-[ (\05391\0557268999602) ] TJ
-/F49 10.9091 Tf
-[ -333 (j) ] TJ
-/F41 10.9091 Tf
-[ -334 (sat) 28 (y) 28 (amsrico) -28 (de07\100gmail\056com) ] TJ
-/F49 10.9091 Tf
-[ -333 (j) ] TJ
-/F41 10.9091 Tf
-[ -334 (Link) 28 (edIn) -1222 (GitHub) -1222 (LeetCo) -28 (de) ] TJ
-0 g
-0 G
-0 g
-0 G
-/F43 11.9552 Tf
--78.373 -26.159 Td
-[ (Educa) 67 (tion) ] TJ
-0 g
-0 G
+/F43 24.7871 Tf 196.855 753.462 Td [(Sa)67(ty)66(am)-377(S)-1(riv)89(ast)67(a)89(v)]TJ/F41 10.9091 Tf 7.206 -16.538 Td [(Soft)28(w)28(are)-334(Engineer)-333(|)-333(F)83(ull)-333(Stac)28(k)-334(Dev)28(elop)-28(er)]TJ -89.688 -16.538 Td [(+91-7268999602)]TJ/F49 10.9091 Tf [-333(j)]TJ/F41 10.9091 Tf [-334(sat)28(y)28(amsrico)-28(de07@gmail.com)]TJ/F49 10.9091 Tf [-333(j)]TJ/F41 10.9091 Tf [-334(Link)28(edIn)-1222(GitHub)-1222(LeetCo)-28(de)]TJ
+0 g 0 G
+0 g 0 G
+/F43 11.9552 Tf -78.373 -26.159 Td [(Educa)67(tion)]TJ
+0 g 0 G
 ET
 q
 1 0 0 1 36 689.843 cm
-[ ] 0 d
-0 J
-0.398 w
-0 0 m
-540 0 l
-S
+[]0 d 0 J 0.398 w 0 0 m 540 0 l S
 Q
-0 g
-0 G
-0 g
-0 G
-0 g
-0 G
+0 g 0 G
+0 g 0 G
+0 g 0 G
 BT
-/F57 10.9091 Tf
-36 676.33 Td
-[ (KIET) -383 (Group) -384 (of) -383 (Institutions) ] TJ
-/F41 10.9091 Tf
-[ -23925 (Ghaziabad\054) -333 (Uttar) -333 (Pradesh) ] TJ
-/F58 10.9091 Tf
-0 -13.549 Td
-[ (B\056T) 77 (e) 51 (ch) -358 (in) -358 (Computer) -357 (Scienc) 51 (e) -358 (and) -358 (Engine) 51 (ering) -357 (\174) -358 (CGP) 76 (A\072) -357 (7\0566) -17497 (2022) -358 (\173) -358 (2026) ] TJ
-0 g
-0 G
-0 g
-0 G
-/F57 10.9091 Tf
-0 -17.755 Td
-[ (Sarasw) 32 (ati) -383 (V) -1 (idy) 32 (a) -383 (Mandir) ] TJ
-/F41 10.9091 Tf
-[ -29639 (Lakhimpur) -333 (Kheri) ] TJ
-/F58 10.9091 Tf
-0 -13.549 Td
-[ (Senior) -358 (Se) 51 (c) 51 (ondary) -357 (\050Class) -358 (XII\051) -358 (\173) -357 (82\045) -31342 (2021) ] TJ
-0 g
-0 G
-0 g
-0 G
-/F57 10.9091 Tf
-0 -17.754 Td
-[ (Sarasw) 32 (ati) -383 (V) -1 (idy) 32 (a) -383 (Mandir) ] TJ
-/F41 10.9091 Tf
-[ -29639 (Lakhimpur) -333 (Kheri) ] TJ
-/F58 10.9091 Tf
-0 -13.549 Td
-[ (Se) 51 (c) 51 (ondary) -358 (\050C) 1 (lass) -358 (X\051) -358 (\173) -358 (92\0565\045) ] TJ
-516.218 0 Td
-[ (2019) ] TJ
-0 g
-0 G
-0 g
-0 G
-/F43 11.9552 Tf
--516.218 -21.059 Td
-[ (Experience) ] TJ
-0 g
-0 G
+/F57 10.9091 Tf 36 676.33 Td [(KIET)-383(Group)-384(of)-383(Institutions)]TJ/F41 10.9091 Tf [-23925(Ghaziabad,)-333(Uttar)-333(Pradesh)]TJ/F58 10.9091 Tf 0 -13.549 Td [(B.T)77(e)51(ch)-358(in)-358(Computer)-357(Scienc)51(e)-358(and)-358(Engine)51(ering)-357(|)-358(CGP)76(A:)-357(7.6)-17497(2022)-358({)-358(2026)]TJ
+0 g 0 G
+0 g 0 G
+/F57 10.9091 Tf 0 -17.755 Td [(Sarasw)32(ati)-383(V)-1(idy)32(a)-383(Mandir)]TJ/F41 10.9091 Tf [-29639(Lakhimpur)-333(Kheri)]TJ/F58 10.9091 Tf 0 -13.549 Td [(Senior)-358(Se)51(c)51(ondary)-357(\050Class)-358(XII\051)-358({)-357(82%)-31342(2021)]TJ
+0 g 0 G
+0 g 0 G
+/F57 10.9091 Tf 0 -17.754 Td [(Sarasw)32(ati)-383(V)-1(idy)32(a)-383(Mandir)]TJ/F41 10.9091 Tf [-29639(Lakhimpur)-333(Kheri)]TJ/F58 10.9091 Tf 0 -13.549 Td [(Se)51(c)51(ondary)-358(\050C)1(lass)-358(X\051)-358({)-358(92.5%)]TJ 516.218 0 Td [(2019)]TJ
+0 g 0 G
+0 g 0 G
+/F43 11.9552 Tf -516.218 -21.059 Td [(Experience)]TJ
+0 g 0 G
 ET
 q
 1 0 0 1 36 574.731 cm
-[ ] 0 d
-0 J
-0.398 w
-0 0 m
-540 0 l
-S
+[]0 d 0 J 0.398 w 0 0 m 540 0 l S
 Q
-0 g
-0 G
-0 g
-0 G
-0 g
-0 G
+0 g 0 G
+0 g 0 G
+0 g 0 G
 BT
-/F57 10.9091 Tf
-36 561.219 Td
-[ (F) 96 (ron) 32 (tend) -384 (In) 32 (tern) -383 (\173) -383 (AMBU) -384 (He) 1 (a) -1 (lthcare) ] TJ
-/F41 10.9091 Tf
-[ -27252 (Re) -1 (mote) ] TJ
-/F58 10.9091 Tf
-0 -13.55 Td
-[ (R) 51 (e) 51 (act\056js) -358 (Devel) 1 (op) 51 (er) -32007 (Nov) -358 (2023) -358 (\173) -358 (Jan) -357 (2024) ] TJ
-0 g
-0 G
-/F57 10.9091 Tf
-12.273 -23.953 Td
-[ (\173) ] TJ
-0 g
-0 G
-/F41 9.9626 Tf
-[ -547 (De) -1 (v) 28 (elop) -27 (e) -1 (d) -333 (reusable) -333 (React\056js) -334 (comp) -27 (onen) 27 (ts) -333 (to) -333 (impro) 28 (v) 27 (e) -333 (UI) -333 (consiste) -1 (n) 1 (c) -1 (y) -333 (and) -333 (main) 28 (tainabilit) 28 (y) 83 (\056) ] TJ
-0 g
-0 G
-/F57 9.9626 Tf
-0.544 -13.433 Td
-[ (\173) ] TJ
-0 g
-0 G
-/F41 9.9626 Tf
-[ -548 (In) 28 (tegrated) -333 (REST) -333 (APIs) -334 (for) -333 (dynamic) -333 (healthcare) -334 (data) -333 (rendering\056) ] TJ
-0 g
-0 G
-/F57 9.9626 Tf
-0 -13.433 Td
-[ (\173) ] TJ
-0 g
-0 G
-/F41 9.9626 Tf
-[ -548 (Con) 28 (v) 28 (erted) -333 (Figma) -334 (designs) -333 (in) 28 (to) -333 (res) -1 (p) -27 (onsiv) 28 (e) -334 (cross\055bro) 28 (wser) -334 (in) 28 (terfaces\056) ] TJ
-0 g
-0 G
-/F57 9.9626 Tf
-0 -13.433 Td
-[ (\173) ] TJ
-0 g
-0 G
-/F41 9.9626 Tf
-[ -548 (Coll) 1 (ab) -28 (orated) -334 (with) -333 (dev) 28 (elop) -28 (ers) -333 (to) -334 (impr) 1 (o) 27 (v) 28 (e) -333 (fron) 28 (tend) -334 (arc) 28 (hitecture\056) ] TJ
-0 g
-0 G
-0 g
-0 G
-/F43 11.9552 Tf
--12.817 -24.167 Td
-[ (Pr) 22 (ojects) ] TJ
-0 g
-0 G
+/F57 10.9091 Tf 36 561.219 Td [(F)96(ron)32(tend)-384(In)32(tern)-383({)-383(AMBU)-384(He)1(a)-1(lthcare)]TJ/F41 10.9091 Tf [-27252(Re)-1(mote)]TJ/F58 10.9091 Tf 0 -13.55 Td [(R)51(e)51(act.js)-358(Devel)1(op)51(er)-32007(Nov)-358(2023)-358({)-358(Jan)-357(2024)]TJ
+0 g 0 G
+/F57 10.9091 Tf 12.273 -23.953 Td [({)]TJ
+0 g 0 G
+/F41 9.9626 Tf [-547(De)-1(v)28(elop)-27(e)-1(d)-333(reusable)-333(React.js)-334(comp)-27(onen)27(ts)-333(to)-333(impro)28(v)27(e)-333(UI)-333(consiste)-1(n)1(c)-1(y)-333(and)-333(main)28(tainabilit)28(y)83(.)]TJ
+0 g 0 G
+/F57 9.9626 Tf 0.544 -13.433 Td [({)]TJ
+0 g 0 G
+/F41 9.9626 Tf [-548(In)28(tegrated)-333(REST)-333(APIs)-334(for)-333(dynamic)-333(healthcare)-334(data)-333(rendering.)]TJ
+0 g 0 G
+/F57 9.9626 Tf 0 -13.433 Td [({)]TJ
+0 g 0 G
+/F41 9.9626 Tf [-548(Con)28(v)28(erted)-333(Figma)-334(designs)-333(in)28(to)-333(res)-1(p)-27(onsiv)28(e)-334(cross-bro)28(wser)-334(in)28(terfaces.)]TJ
+0 g 0 G
+/F57 9.9626 Tf 0 -13.433 Td [({)]TJ
+0 g 0 G
+/F41 9.9626 Tf [-548(Coll)1(ab)-28(orated)-334(with)-333(dev)28(elop)-28(ers)-333(to)-334(impr)1(o)27(v)28(e)-333(fron)28(tend)-334(arc)28(hitecture.)]TJ
+0 g 0 G
+0 g 0 G
+/F43 11.9552 Tf -12.817 -24.167 Td [(Pr)22(ojects)]TJ
+0 g 0 G
 ET
 q
 1 0 0 1 36 454.866 cm
-[ ] 0 d
-0 J
-0.398 w
-0 0 m
-540 0 l
-S
+[]0 d 0 J 0.398 w 0 0 m 540 0 l S
 Q
-0 g
-0 G
+0 g 0 G
 BT
-/F57 10.9091 Tf
-36 441.269 Td
-[ (MealMin) 32 (t) -383 (\173) -384 (F) 96 (ull) -383 (Stac) 32 (k) -384 (F) 96 (o) -32 (o) -32 (d) -383 (Deliv) 32 (ery) -384 (Platform) -383 (\072) -511 (2025) ] TJ
-/F41 9.9626 Tf
-[ -12654 (Liv) 28 (e) -333 (\174) -334 (Admin) -333 (\174) -333 (GitHub) ] TJ
-0 g
-0 G
-/F60 10.9091 Tf
-16.395 -22.367 Td
-[ (\210) ] TJ
-0 g
-0 G
-/F41 9.9626 Tf
-[ -547 (Dev) 27 (elop) -27 (ed) -334 (a) -333 (MERN) -333 (fo) -28 (o) -28 (d) -333 (deliv) 28 (ery) -334 (platform) -333 (with) -333 (separate) -334 (customer) -333 (and) -333 (admin) -334 (appl) 1 (ic) -1 (ati) 1 (o) -1 (n) 1 (s) -1 (\056) ] TJ
-0 g
-0 G
-/F61 9.9626 Tf
-0.443 -18.414 Td
-[ (\210) ] TJ
-0 g
-0 G
-/F41 9.9626 Tf
-[ -547 (I) -1 (mpl) 1 (e) -1 (men) 28 (ted) -333 (JWT) -333 (Authen) 27 (tication\054) -333 (Role\055Based) -333 (Authorization) -334 (and) -333 (REST) -333 (APIs\056) ] TJ
-0 g
-0 G
-/F61 9.9626 Tf
-0 -18.415 Td
-[ (\210) ] TJ
-0 g
-0 G
-/F41 9.9626 Tf
-[ -547 (I) -1 (n) 28 (tegrated) -333 (Razorpa) 28 (y) -334 (pa) 28 (ymen) 28 (t) -333 (gatew) 27 (a) 28 (y) -333 (and) -333 (cloud) -334 (deplo) 28 (ymen) 28 (t) -333 (using) -334 (V) 84 (ercel\054) -334 (Render) -333 (and) -333 (MongoDB) -334 (A) 28 (tlas\056) ] TJ
-/F57 10.9091 Tf
--16.838 -21.968 Td
-[ (AI) -383 (In) 32 (tervi) -1 (e) 1 (w) -384 (Platform) -383 (\072) -511 (2026) ] TJ
-/F41 9.9626 Tf
-[ -30803 (Liv) 28 (e) -334 (\174) -333 (GitHub) ] TJ
-0 g
-0 G
-/F60 10.9091 Tf
-16.395 -22.367 Td
-[ (\210) ] TJ
-0 g
-0 G
-/F41 9.9626 Tf
-[ -547 (Built) -334 (an) -333 (AI\055p) -28 (o) 28 (w) 28 (ered) -334 (in) 28 (terview) -333 (preparation) -333 (platform) -334 (using) -333 (React\054) -333 (No) -28 (de\056js) -333 (and) -334 (MongoDB\056) ] TJ
-0 g
-0 G
-/F61 9.9626 Tf
-0.443 -18.415 Td
-[ (\210) ] TJ
-0 g
-0 G
-/F41 9.9626 Tf
-[ -547 (I) -1 (n) 28 (tegrated) -333 (Generativ) 28 (e) -334 (AI) -333 (APIs) -333 (to) -334 (generate) -333 (role\055sp) -28 (eci\014c) -333 (in) 28 (terview) -334 (questions) -333 (from) -333 (uploaded) -334 (resumes\056) ] TJ
-0 g
-0 G
-/F61 9.9626 Tf
-0 -18.414 Td
-[ (\210) ] TJ
-0 g
-0 G
-/F41 9.9626 Tf
-[ -547 (I) -1 (mpl) 1 (e) -1 (men) 28 (ted) -333 (resume) -334 (up) 1 (load\054) -334 (authen) 28 (tication) -333 (and) -333 (in) 27 (terview) -333 (history) -333 (mo) -28 (dules\056) ] TJ
-/F57 10.9091 Tf
--16.838 -21.969 Td
-[ (F) 96 (o) -32 (otStream) -383 (\050Ongoing\051) ] TJ
-/F41 9.9626 Tf
-468.67 0 Td
-[ (Liv) 28 (e) -334 (\174) -333 (GitHub) ] TJ
-0 g
-0 G
-/F60 10.9091 Tf
--452.275 -22.367 Td
-[ (\210) ] TJ
-0 g
-0 G
-/F41 9.9626 Tf
-[ -547 (Dev) 27 (eloping) -333 (a) -333 (fo) -28 (otball) -333 (managemen) 27 (t) -333 (platform) -333 (with) -333 (matc) 27 (h) -333 (sc) 28 (heduling\054) -333 (te) -1 (ams) -333 (and) -333 (admin) -333 (dash) 27 (b) -27 (oard\056) ] TJ
-0 g
-0 G
-/F61 9.9626 Tf
-0.443 -18.414 Td
-[ (\210) ] TJ
-0 g
-0 G
-/F41 9.9626 Tf
-[ -547 (Us) -1 (in) 1 (g) -334 (React\054) -333 (No) -28 (de\056js\054) -333 (Express\056js\054) -334 (MongoDB) -333 (and) -333 (JWT) -334 (Au) 1 (then) 27 (tication\056) ] TJ
-0 g
-0 G
-0 g
-0 G
-/F43 11.9552 Tf
--16.838 -24.167 Td
-[ (Leadership) -378 (\046) -378 (A) 30 (chi) -1 (e) 1 (v) -1 (e) 1 (ments) ] TJ
-0 g
-0 G
+/F57 10.9091 Tf 36 441.269 Td [(MealMin)32(t)-383({)-384(F)96(ull)-383(Stac)32(k)-384(F)96(o)-32(o)-32(d)-383(Deliv)32(ery)-384(Platform)-383(:)-511(2025)]TJ/F41 9.9626 Tf [-12654(Liv)28(e)-333(|)-334(Admin)-333(|)-333(GitHub)]TJ
+0 g 0 G
+/F60 10.9091 Tf 16.395 -22.367 Td [(\210)]TJ
+0 g 0 G
+/F41 9.9626 Tf [-547(Dev)27(elop)-27(ed)-334(a)-333(MERN)-333(fo)-28(o)-28(d)-333(deliv)28(ery)-334(platform)-333(with)-333(separate)-334(customer)-333(and)-333(admin)-334(appl)1(ic)-1(ati)1(o)-1(n)1(s)-1(.)]TJ
+0 g 0 G
+/F61 9.9626 Tf 0.443 -18.414 Td [(\210)]TJ
+0 g 0 G
+/F41 9.9626 Tf [-547(I)-1(mpl)1(e)-1(men)28(ted)-333(JWT)-333(Authen)27(tication,)-333(Role-Based)-333(Authorization)-334(and)-333(REST)-333(APIs.)]TJ
+0 g 0 G
+/F61 9.9626 Tf 0 -18.415 Td [(\210)]TJ
+0 g 0 G
+/F41 9.9626 Tf [-547(I)-1(n)28(tegrated)-333(Razorpa)28(y)-334(pa)28(ymen)28(t)-333(gatew)27(a)28(y)-333(and)-333(cloud)-334(deplo)28(ymen)28(t)-333(using)-334(V)84(ercel,)-334(Render)-333(and)-333(MongoDB)-334(A)28(tlas.)]TJ/F57 10.9091 Tf -16.838 -21.968 Td [(AI)-383(In)32(tervi)-1(e)1(w)-384(Platform)-383(:)-511(2026)]TJ/F41 9.9626 Tf [-30803(Liv)28(e)-334(|)-333(GitHub)]TJ
+0 g 0 G
+/F60 10.9091 Tf 16.395 -22.367 Td [(\210)]TJ
+0 g 0 G
+/F41 9.9626 Tf [-547(Built)-334(an)-333(AI-p)-28(o)28(w)28(ered)-334(in)28(terview)-333(preparation)-333(platform)-334(using)-333(React,)-333(No)-28(de.js)-333(and)-334(MongoDB.)]TJ
+0 g 0 G
+/F61 9.9626 Tf 0.443 -18.415 Td [(\210)]TJ
+0 g 0 G
+/F41 9.9626 Tf [-547(I)-1(n)28(tegrated)-333(Generativ)28(e)-334(AI)-333(APIs)-333(to)-334(generate)-333(role-sp)-28(eci\014c)-333(in)28(terview)-334(questions)-333(from)-333(uploaded)-334(resumes.)]TJ
+0 g 0 G
+/F61 9.9626 Tf 0 -18.414 Td [(\210)]TJ
+0 g 0 G
+/F41 9.9626 Tf [-547(I)-1(mpl)1(e)-1(men)28(ted)-333(resume)-334(up)1(load,)-334(authen)28(tication)-333(and)-333(in)27(terview)-333(history)-333(mo)-28(dules.)]TJ/F57 10.9091 Tf -16.838 -21.969 Td [(F)96(o)-32(otStrean)-383(\050Ongoing\051)]TJ/F41 9.9626 Tf 468.67 0 Td [(Liv)28(e)-334(|)-333(GitHub)]TJ
+0 g 0 G
+/F60 10.9091 Tf -452.275 -22.367 Td [(\210)]TJ
+0 g 0 G
+/F41 9.9626 Tf [-547(Dev)27(eloping)-333(a)-333(fo)-28(otball)-333(managemen)27(t)-333(platform)-333(with)-333(matc)27(h)-333(sc)28(heduling,)-333(te)-1(ams)-333(and)-333(admin)-333(dash)27(b)-27(oard.)]TJ
+0 g 0 G
+/F61 9.9626 Tf 0.443 -18.414 Td [(\210)]TJ
+0 g 0 G
+/F41 9.9626 Tf [-547(Us)-1(in)1(g)-334(React,)-333(No)-28(de.js,)-333(Express.js,)-334(MongoDB)-333(and)-333(JWT)-334(Au)1(then)27(tication.)]TJ
+0 g 0 G
+0 g 0 G
+/F43 11.9552 Tf -16.838 -24.167 Td [(Leadership)-378(&)-378(A)30(chi)-1(e)1(v)-1(e)1(ments)]TJ
+0 g 0 G
 ET
 q
 1 0 0 1 36 209.608 cm
-[ ] 0 d
-0 J
-0.398 w
-0 0 m
-540 0 l
-S
+[]0 d 0 J 0.398 w 0 0 m 540 0 l S
 Q
-0 g
-0 G
-0 g
-0 G
+0 g 0 G
+0 g 0 G
 BT
-/F60 10.9091 Tf
-52.395 196.669 Td
-[ (\210) ] TJ
-0 g
-0 G
-/F41 9.9626 Tf
-[ -547 (Solv) 27 (ed) -333 (1300\053) -333 (DSA) -334 (p) 1 (roblems) -334 (across) -333 (LeetCo) -28 (de) -334 (an) 1 (d) -334 (Co) -28 (deChef\056) ] TJ
-0 g
-0 G
-/F61 9.9626 Tf
-0.443 -18.415 Td
-[ (\210) ] TJ
-0 g
-0 G
-/F41 9.9626 Tf
-[ -547 (Winner\054) -334 (Innotec) 28 (h\04722) -333 (Co) -28 (ding) -333 (Hac) 27 (k) 56 (athon\056) ] TJ
-0 g
-0 G
-/F61 9.9626 Tf
-0 -18.414 Td
-[ (\210) ] TJ
-0 g
-0 G
-/F41 9.9626 Tf
-[ -547 (C) -1 (ap) 1 (tain\054) -334 (F) 28 (C) -333 (KIET) -334 (F) 84 (o) -28 (otball) -333 (T) 83 (eam) -333 (and) -334 (represen) 28 (ted) -333 (at) -334 (State) -333 (Lev) 28 (el) -334 (F) 84 (o) -28 (otball) -333 (comp) -28 (etitions\056) ] TJ
-0 g
-0 G
-0 g
-0 G
-/F43 11.9552 Tf
--16.838 -24.167 Td
-[ (Technical) -378 (Skills) ] TJ
-0 g
-0 G
+/F60 10.9091 Tf 52.395 196.669 Td [(\210)]TJ
+0 g 0 G
+/F41 9.9626 Tf [-547(Solv)27(ed)-333(1300+)-333(DSA)-334(p)1(roblems)-334(across)-333(LeetCo)-28(de)-334(an)1(d)-334(Co)-28(deChef.)]TJ
+0 g 0 G
+/F61 9.9626 Tf 0.443 -18.415 Td [(\210)]TJ
+0 g 0 G
+/F41 9.9626 Tf [-547(Winner,)-334(Innotec)28(h'22)-333(Co)-28(ding)-333(Hac)27(k)56(athon.)]TJ
+0 g 0 G
+/F61 9.9626 Tf 0 -18.414 Td [(\210)]TJ
+0 g 0 G
+/F41 9.9626 Tf [-547(C)-1(ap)1(tain,)-334(F)28(C)-333(KIET)-334(F)84(o)-28(otball)-333(T)83(eam)-333(and)-334(represen)28(ted)-333(at)-334(State)-333(Lev)28(el)-334(F)84(o)-28(otball)-333(comp)-28(etitions.)]TJ
+0 g 0 G
+0 g 0 G
+/F43 11.9552 Tf -16.838 -24.167 Td [(Technical)-378(Skills)]TJ
+0 g 0 G
 ET
 q
 1 0 0 1 36 131.289 cm
-[ ] 0 d
-0 J
-0.398 w
-0 0 m
-540 0 l
-S
+[]0 d 0 J 0.398 w 0 0 m 540 0 l S
 Q
-0 g
-0 G
+0 g 0 G
 BT
-/F57 10.9091 Tf
-36 117.693 Td
-[ (Languages\072) ] TJ
-/F41 10.9091 Tf
-[ -444 (C\053\053\054) -334 (Python\054) -333 (Ja) 28 (v) 55 (aS) 1 (c) -1 (ri) 1 (pt\054) -334 (C\054) -333 (SQL) ] TJ
-/F57 10.9091 Tf
-0 -19.219 Td
-[ (F) 96 (ron) 32 (tend\072) ] TJ
-/F41 10.9091 Tf
-[ -445 (React\056js\054) -333 (HTML5\054) -333 (CSS3\054) -334 (T) 84 (ailwind) -334 (CS) 1 (S\054) -334 (Bo) -28 (otstrap\054) -333 (Con) 28 (text) -333 (API) ] TJ
-/F57 10.9091 Tf
-0 -19.218 Td
-[ (Bac) 32 (k) 32 (end\072) ] TJ
-/F41 10.9091 Tf
-[ -445 (No) -27 (de\056js\054) -334 (Express\056js\054) -333 (REST) -333 (APIs\054) -334 (JWT) -333 (Authen) 28 (tication\054) -333 (Multer) ] TJ
-/F57 10.9091 Tf
-0 -19.219 Td
-[ (Databases\072) ] TJ
-/F41 10.9091 Tf
-[ -445 (MongoDB\054) -333 (MySQL\054) -333 (Mongo) -28 (ose) ] TJ
-/F57 10.9091 Tf
-0 -19.218 Td
-[ (T) 96 (o) -32 (ols\072) ] TJ
-/F41 10.9091 Tf
-[ -445 (Git\054) -333 (GitHub\054) -333 (P) 28 (ostman\054) -334 (MongoDB) -333 (A) 28 (tlas\054) -334 (V) 84 (ercel\054) -334 (Render) ] TJ
-/F57 10.9091 Tf
-0 -19.219 Td
-[ (Core) -383 (CS\072) ] TJ
-/F41 10.9091 Tf
-[ -334 (Data) -333 (Structures) -333 (\046) -333 (Algorithms\054) -334 (OOP) 84 (\054) -334 (DBMS\054) -333 (Op) -28 (erating) -333 (Systems\054) -333 (Computer) -334 (Net) 28 (w) 28 (orks) ] TJ
-0 g
-0 G
-0 g
-0 G
+/F57 10.9091 Tf 36 117.693 Td [(Languages:)]TJ/F41 10.9091 Tf [-444(C++,)-334(Python,)-333(Ja)28(v)55(aS)1(c)-1(ri)1(pt,)-334(C,)-333(SQL)]TJ/F57 10.9091 Tf 0 -19.219 Td [(F)96(ron)32(tend:)]TJ/F41 10.9091 Tf [-445(React.js,)-333(HTML5,)-333(CSS3,)-334(T)84(ailwind)-334(CS)1(S,)-334(Bo)-28(otstrap,)-333(Con)28(text)-333(API)]TJ/F57 10.9091 Tf 0 -19.218 Td [(Bac)32(k)32(end:)]TJ/F41 10.9091 Tf [-445(No)-27(de.js,)-334(Express.js,)-333(REST)-333(APIs,)-334(JWT)-333(Authen)28(tication,)-333(Multer)]TJ/F57 10.9091 Tf 0 -19.219 Td [(Databases:)]TJ/F41 10.9091 Tf [-445(MongoDB,)-333(MySQL,)-333(Mongo)-28(ose)]TJ/F57 10.9091 Tf 0 -19.218 Td [(T)96(o)-32(ols:)]TJ/F41 10.9091 Tf [-445(Git,)-333(GitHub,)-333(P)28(ostman,)-334(MongoDB)-333(A)28(tlas,)-334(V)84(ercel,)-334(Render)]TJ/F57 10.9091 Tf 0 -19.219 Td [(Core)-383(CS:)]TJ/F41 10.9091 Tf [-334(Data)-333(Structures)-333(&)-333(Algorithms,)-334(OOP)84(,)-334(DBMS,)-333(Op)-28(erating)-333(Systems,)-333(Computer)-334(Net)28(w)28(orks)]TJ
+0 g 0 G
+0 g 0 G
 ET
+
+Q
+
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+1 1 1 rg
+n
+35 270.5 180 20 re
+f*
+0.066667 0.066667 0.066667 rg
+BT
+/F2 10.5 Tf
+12.6 TL
+ET
+BT
+1 0 0 1 36 277.2 Tm
+(FootStream \050Ongoing\051) Tj
+T*
+ET
+Q
+
 
 endstream
 endobj
+17 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+18 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
 19 0 obj
-<<
-/Count 1
-/Kids [ 6 0 R ]
-/Type /Pages
->>
-endobj
-20 0 obj
-<<
-/Font <<
-/F41 21 0 R
-/F43 26 0 R
-/F49 31 0 R
-/F57 36 0 R
-/F58 41 0 R
-/F60 46 0 R
-/F61 52 0 R
->>
-/ProcSet [ /PDF /Text ]
->>
-endobj
-21 0 obj
 <<
 /BaseFont /JDHSSX+CMR10
 /FirstChar 12
-/FontDescriptor 22 0 R
+/FontDescriptor 20 0 R
 /LastChar 124
 /Subtype /Type1
-/ToUnicode 24 0 R
+/ToUnicode 22 0 R
 /Type /Font
-/Widths 25 0 R
+/Widths 23 0 R
 >>
 endobj
-22 0 obj
+20 0 obj
 <<
 /Ascent 694
 /CapHeight 683
@@ -629,7 +429,7 @@ endobj
 /Descent -194
 /Flags 4
 /FontBBox [ -40 -250 1009 750 ]
-/FontFile 23 0 R
+/FontFile 21 0 R
 /FontName /JDHSSX+CMR10
 /ItalicAngle 0
 /StemV 69
@@ -637,7 +437,7 @@ endobj
 /XHeight 431
 >>
 endobj
-23 0 obj
+21 0 obj
 <<
 /Filter /FlateDecode
 /Length1 2379
@@ -732,7 +532,7 @@ c-≠ËcÖÛﬁk®Q:1Y((Ö≠—ü• b€Ö∆qrP0T(ºPÀÆ‘ù@5v≠eZ(ﬁ=¿ÿ…/¬,,L™ó≥®vB !≤Ω˘úâ
 k®◊ÉxYÚ–Iµ\äk¢g™ì≈JÈk2Uùxq√D∆+≤SW.‰ﬂºëX¢L∂z4fÒ”;’º»÷t&ô.™‹Tîô—
 endstream
 endobj
-24 0 obj
+22 0 obj
 <<
 /Filter /FlateDecode
 /Length 740
@@ -742,22 +542,22 @@ xúmU¡n‚0ºÁ+ºáJÌÅb;$Å
 !Ÿ	ë8Ï∂*’jØêòn$H¢$˙˜ÎÒ#∏l{ çü«œ3ˆ`Ó~ºl'™lˆf>rˆj˙Ê‹fí˛‹µ¡›]÷Áì©á_∆î¶g˚'ˆ“5≈÷Ï>›dõ∫,yS«siF÷˜$mﬁ´⁄S∞ª3&≈©|≤?W«°™'‹∑j8ZŒw”Ã÷ÿMçπ%øM◊WM˝ƒƒ#Á‹÷uô6'xËÉÈEõé U]v1liÅê¨¨ä·2rﬂ≈…o?˙¡ú6ı°	ñK6}µì˝–}8Ö¡Ùπ+MW’ÔÏ˛FôùŸû€ˆh†ÇÒ`µb•9ÿÜ÷˚Ø›…∞ÈwØî∑è÷0È∆ÇTMi˙vWònWøõ`…˘ä-Û|ò∫¸o.°˚√HM,ïœÒ™h,eh±åQ‡€&CMÖπ-Ñπ≈,ñ±∞8QÆ`q∞L0ô§hƒz(ÙPãÎ.V◊® ôèääøªÓ¢ùá,„h,%èÅ%’°ÄáÑ5å8¢8pLÿıπÏÏ÷Bß“ı$qå∆©/0Œ¸8≈x˝â?rÚ€x¬y!ŒB¿É=…X˙ÑÛ¿ıÿyê©„82ÉVA◊†p»"°∫û”Z«qﬁxÊ8tkxŒõà‡_êØ‹Ò…SÍ8k‚H`Ú·ˆïÇn˙•§kÃÄ¬RONH=CpB:#=—%8ìà88—ö¸BCîì/Ùå9Ò°!…®~B¸}“ÈÓRq“âÛT¬ÁFIü˙‹®ôœçä|nTÏs£ü•|neEAè∫xw¸ÃÁI}Œ∆ü≤öﬂÊIãØy“ÚkûtËÛ§g>O:Úy“±œìN|ûÙ‹ÁI/|û¥Úy“⁄ÁIß>O:Ûy“kü'ù˚<•‹Á)>O©ÙyJg◊;sø|˜K«€ÑwÙ˙ÍÁÆ≥¢{l›Cá'Æ™Õı=nõ´‹«=‰„ﬂFœyÒÛ®P
 endstream
 endobj
-25 0 obj
+23 0 obj
 [ 555.6 555.6 833.3 833.3 277.8 305.6 500 500 500 500 500 750 444.4 500 722.2 777.8 500 902.8 1013.9 777.8 277.8 277.8 500 833.3 500 833.3 777.8 277.8 388.9 388.9 500 777.8 277.8 333.3 277.8 500 500 500 500 500 500 500 500 500 500 500 277.8 277.8 277.8 777.8 472.2 472.2 777.8 750 708.3 722.2 763.9 680.6 652.8 784.7 750 361.1 513.9 777.8 625 916.7 750 777.8 680.6 777.8 736.1 555.6 722.2 750 750 1027.8 750 750 611.1 277.8 500 277.8 500 277.8 277.8 500 555.6 444.4 555.6 444.4 305.6 500 555.6 277.8 305.6 527.8 277.8 833.3 555.6 500 555.6 527.8 391.7 394.4 388.9 555.6 527.8 722.2 527.8 527.8 444.4 500 1000 ]
 endobj
-26 0 obj
+24 0 obj
 <<
 /BaseFont /IMWSLW+CMCSC10
 /FirstChar 38
-/FontDescriptor 27 0 R
+/FontDescriptor 25 0 R
 /LastChar 121
 /Subtype /Type1
-/ToUnicode 29 0 R
+/ToUnicode 27 0 R
 /Type /Font
-/Widths 30 0 R
+/Widths 28 0 R
 >>
 endobj
-27 0 obj
+25 0 obj
 <<
 /Ascent 514
 /CapHeight 683
@@ -765,7 +565,7 @@ endobj
 /Descent 0
 /Flags 4
 /FontBBox [ 14 -250 1077 750 ]
-/FontFile 28 0 R
+/FontFile 26 0 R
 /FontName /IMWSLW+CMCSC10
 /ItalicAngle 0
 /StemV 72
@@ -773,7 +573,7 @@ endobj
 /XHeight 431
 >>
 endobj
-28 0 obj
+26 0 obj
 <<
 /Filter /FlateDecode
 /Length1 1785
@@ -826,7 +626,7 @@ l!9S!=⁄EºXˇ9QjΩx‘ÂÅ˘©Ãè]v £1Ÿ EpMZ:¢r≠g GÁ•Ã—zc©NÂœM!G^\˜-óáÙuRyØßp?
 _ú ºT⁄Can«\‰’•∫ø˘‘ƒµ“WmxXº¥ŸpÂvÊgmßÀ«∂’ÛØ+ÍˇÓÇ¨
 endstream
 endobj
-29 0 obj
+27 0 obj
 <<
 /Filter /FlateDecode
 /Length 711
@@ -836,22 +636,22 @@ xúmTMo‚0ΩÁWxï⁄≈vHUÑdÁC‚∞mU™’^!1›Hê†$˙Ô◊3C	ı zøøÃºÃ√Ø˜ÌÃ‘›ﬁÕ¬g)>‹–]˙ Õ≤ﬂª
 k-c¿ö‚p°	[¿¬‡ànêÄc¬XÁz3ÊÇN≠4÷¥àW†YfÑëü”À%Äƒ9%bÎô*‘©Bà+–Èõ|•©†AÖƒ_ Fù:CÍ‘9ËQ‘YÉ5ä¿K EÍó9r®œËW8ÅfïaºD>ÈœêSG&˝xØVÙé†_kU8!ºÚ8∫é0L5#‡DΩ‘èJ“¸XÍ'9≈Åü?á:	i¿YI†WFÒ‹çÊπõêÁn<wÒ‹MÃs7	œ›ûª!√–c®WƒœŸ¶`?òí˝`%˚¡*ˆÉ’Ï≤ÏÇ˝`#ˆÉçŸ6a?ÿ%˚¡Æÿ÷∞¨e?ÿå˝`sˆÉ-ÿ∂d?dí˝ê)ˆC¶ŸŸ‚6¸:ÒkÑuÎÌ∂ä™Kﬂ˚-Ö;wlù¶u∑5yÓŒêÖ?‹Ø”Náß∑2¯ïÛñ>
 endstream
 endobj
-30 0 obj
+28 0 obj
 [ 844.4 319.4 436.1 436.1 552.8 844.4 319.4 377.8 319.4 552.8 552.8 552.8 552.8 552.8 552.8 552.8 552.8 552.8 552.8 552.8 319.4 319.4 844.4 844.4 844.4 523.6 844.4 813.9 770.8 786.1 829.2 741.7 712.5 851.4 813.9 405.5 566.7 843 683.3 988.9 813.9 844.4 741.7 844.4 800 611.1 786.1 813.9 813.9 1105.5 813.9 813.9 669.4 319.4 552.8 319.4 552.8 319.4 319.4 613.3 580 591.1 624.4 557.8 535.6 641.1 613.3 302.2 424.4 635.6 513.3 746.7 613.3 635.6 557.8 635.6 602.2 457.8 591.1 613.3 613.3 835.6 613.3 613.3 ]
 endobj
-31 0 obj
+29 0 obj
 <<
 /BaseFont /XDJWFC+CMSY10
 /FirstChar 106
-/FontDescriptor 32 0 R
+/FontDescriptor 30 0 R
 /LastChar 106
 /Subtype /Type1
-/ToUnicode 34 0 R
+/ToUnicode 32 0 R
 /Type /Font
-/Widths 35 0 R
+/Widths 33 0 R
 >>
 endobj
-32 0 obj
+30 0 obj
 <<
 /Ascent 750
 /CapHeight 683
@@ -859,7 +659,7 @@ endobj
 /Descent -194
 /Flags 4
 /FontBBox [ -29 -960 1116 775 ]
-/FontFile 33 0 R
+/FontFile 31 0 R
 /FontName /XDJWFC+CMSY10
 /ItalicAngle -14
 /StemV 40
@@ -867,7 +667,7 @@ endobj
 /XHeight 431
 >>
 endobj
-33 0 obj
+31 0 obj
 <<
 /Filter /FlateDecode
 /Length1 1379
@@ -913,7 +713,7 @@ C†Ëπ◊©ú‰›∆ñmO¬ØæN&ﬂ0Ùˇﬁ&i9vÖ§UYÛ\ÆºõüßN‹ﬂïﬂì¢J≥f»j<=}∏+§,Å÷^—àMÕUº|õµJj
 Vá}ÛKÿÓ›º!Ø^P¸√0åû$Ç6∑B6!Õ;ﬁËÅÃ˘E´øê®ÉD	mi˚≈k◊’ÚÚˇ lEÆ
 endstream
 endobj
-34 0 obj
+32 0 obj
 <<
 /Filter /FlateDecode
 /Length 900
@@ -925,22 +725,22 @@ Mﬂäyu˚>€.N€Ò5K)WbπŸ¨ä8ˆ≠i«[û_Æπu ïM˙—zQ≠ä•“)VÜÄ⁄(TÿÄ‡ xø‡ﬁ¢†ûjyã∞
 d—äc™CZC˘<£7√3J gÛzÃn¯˛H»∞Ì·ÃYÅ…ö‰TúØaÖäÔØ∆,_ªú-üóOÎ87À}Í€K‘¥‹óLlπoKÒöÚ+ g≠JÃ‚.æGZyÛ∫ãVèc≠48∏íÔº‰ÿWt˘]Õ:P~`è·åÒ±ñrZéq.nÕ1]««‡SˇÊ/©ﬂPï˝Ôuˆø7ŸˇæÃ˛˜Uˆø∑Ÿˇﬁeˇ˚:˚?»Ïˇ†≤ˇÉŒ˛&˚?îŸˇ!dˇá&˚ø1yñ¶ºÕH∑ún5˛π„)∫Ω›yö“ìBÔΩx#Ü1ﬁû¥√˛Ä]ÙGo·ıÒ≈◊èMÒ?ÆXÍ
 endstream
 endobj
-35 0 obj
+33 0 obj
 [ 277.8 ]
 endobj
-36 0 obj
+34 0 obj
 <<
 /BaseFont /TAUTZA+CMBX10
 /FirstChar 40
-/FontDescriptor 37 0 R
+/FontDescriptor 35 0 R
 /LastChar 123
 /Subtype /Type1
-/ToUnicode 39 0 R
+/ToUnicode 37 0 R
 /Type /Font
-/Widths 40 0 R
+/Widths 38 0 R
 >>
 endobj
-37 0 obj
+35 0 obj
 <<
 /Ascent 694
 /CapHeight 686
@@ -948,7 +748,7 @@ endobj
 /Descent -194
 /Flags 4
 /FontBBox [ -56 -250 1164 750 ]
-/FontFile 38 0 R
+/FontFile 36 0 R
 /FontName /TAUTZA+CMBX10
 /ItalicAngle 0
 /StemV 114
@@ -956,7 +756,7 @@ endobj
 /XHeight 444
 >>
 endobj
-38 0 obj
+36 0 obj
 <<
 /Filter /FlateDecode
 /Length1 2083
@@ -1028,7 +828,7 @@ NÿΩ§u]∫q`êîTÕÏÑ¡%ôz]€€EÇwèF÷_à∑Wy<w≥AõbXUM7Ì.∆`√°<a9˜w¡Õ°¶®8•ùöÀ’”öF
 R)Ö¨≥^LÑ!Œ¥P)6‰"´ÿ4?ÀÄÌ'1:îmZ®Iñ7…ÔπÉ\r&6b}ßV^ŸahîœÈâ%Ï¢˝u¿≠ómHÉPèaÓ≤‡¯À¡Äÿg±Ä@|!øA5Üæˇœ;öY—jâ<¯¯.(Í®™	EbˇÏîÕ/‚Û⁄—¥fÜH≠4º_òõÒ⁄É¿àn4~¸U‘“˛Õìé-@1ÑË™—Q‰ª]1R„∏Ox2‡:rßçÜYRReº’@∂≠2¢Å⁄q◊Ñç“≈ÿ˛†ËÑ’§˘q}¨≠†p/	lWÅ†„∂PÂ§Â@A„+î¬π∑Â,Îe¥h«h”^-éùå±x∞:áx˙+jä÷˚%Ê£©h?TÏ¬-∞Â™(÷¶Ë¨⁄n≥¿TÎ…oqg◊@˛—ù≠Óÿíêcb^W∑GáÆ˝Ô%yÔøFfâH≥7çç|ü∆—Ñxˇ9éﬁ∆±Ö6Øïâí8Î*XÚ)>:üyc6Ull
 endstream
 endobj
-39 0 obj
+37 0 obj
 <<
 /Filter /FlateDecode
 /Length 742
@@ -1041,22 +841,22 @@ xúmU¡n‚0ºÁ+ºáJÌÅb;$Å
 zTÔ›Ò3ü'ı9 ¸i~õ'-æÊIÀØy“°œìû¯<È»ÁI«>O:Òy“Sü'=Ûy“ ÁIkü'ù˙<ÈÃÁI/}ûtÓÛîrüßT¯<•“Á)ù\ÔÃ˝Ú›/o^“Î≥W\⁄÷æàÓπuû∏™6◊˘‘ú∞ }‹S>¸w`Ùíˇ @Ã™X
 endstream
 endobj
-40 0 obj
+38 0 obj
 [ 447.2 447.2 575 894.4 319.4 383.3 319.4 575 575 575 575 575 575 575 575 575 575 575 319.4 319.4 350 894.4 543.1 543.1 894.4 869.4 818.1 830.6 881.9 755.5 723.6 904.2 900 436.1 594.4 901.4 691.7 1091.7 900 863.9 786.1 863.9 862.5 638.9 800 884.7 869.4 1188.9 869.4 869.4 702.8 319.4 602.8 319.4 575 319.4 319.4 559 638.9 511.1 638.9 527.1 351.4 575 638.9 319.4 351.4 606.9 319.4 958.3 638.9 575 638.9 606.9 473.6 453.6 447.2 638.9 606.9 830.6 606.9 606.9 511.1 575 ]
 endobj
-41 0 obj
+39 0 obj
 <<
 /BaseFont /ZRUENM+CMTI10
 /FirstChar 37
-/FontDescriptor 42 0 R
+/FontDescriptor 40 0 R
 /LastChar 124
 /Subtype /Type1
-/ToUnicode 44 0 R
+/ToUnicode 42 0 R
 /Type /Font
-/Widths 45 0 R
+/Widths 43 0 R
 >>
 endobj
-42 0 obj
+40 0 obj
 <<
 /Ascent 694
 /CapHeight 683
@@ -1064,7 +864,7 @@ endobj
 /Descent -194
 /Flags 4
 /FontBBox [ -35 -250 1124 750 ]
-/FontFile 43 0 R
+/FontFile 41 0 R
 /FontName /ZRUENM+CMTI10
 /ItalicAngle -14
 /StemV 68
@@ -1072,7 +872,7 @@ endobj
 /XHeight 431
 >>
 endobj
-43 0 obj
+41 0 obj
 <<
 /Filter /FlateDecode
 /Length1 2153
@@ -1162,7 +962,7 @@ z°◊Å	33·&Æ˛øöz5I|áºôœ+†]wÈ^∑y"´Œp∞ó¢Áéµ†¸ó§∞∞K§^ ıË6Û‰™",∆>áébòáF
 B ≈©6;;–éœÉM4ù*Ò#rÛ<O2G*˜¢z¢CÅÈ˛‚Ü,öKPZc8†«æúÓ_;_õ?Sˇ ≈(æ≤x`›K·ΩêbLﬂÿCÍù¨Â»'…~p˚*ã_Â‚ãQ©#ø¢Úûê§—h’˙ã;
 endstream
 endobj
-44 0 obj
+42 0 obj
 <<
 /Filter /FlateDecode
 /Length 750
@@ -1172,29 +972,29 @@ xúmUMo‚0ΩÁWxï⁄≈$Å
 !Ÿ	ë8Ï∂*’jØêòn$HPá˛˚ıÛ\∂=Õåü«ÔŸO√›èóıHWÌ÷é‘#gØˆ‘ûª“é≤üõctwó∑Â˘`õ˛óµï≠Ü’”{È⁄rm{vü≠ÚUS˜ºj ˝π≤Í{ê±Ôu 8á›øŸ?£Ú–◊Çè∂Ázﬂ◊Õà¸V˜{˙vùπ"ª-2øÈ∑ÌNu€<1Ò»9wÖeSeÌ2N—¯BÖçrª∫©∫∂ªHHV’e…¸∑<∏˚¿Êı«©∑áU≥k£˘úç_›‚©Ô><«áh¸‹U∂´õwvKÕ-≠œ«„ﬁÇ„—b¡*ªsù˛_õÉe„o5^1oGÀ§œÒ*€ ûéõ“võÊ›FsŒl^ã»6’k)ÌÿÓhÍ†|äè“Ò"öÀÿ≈2AÅK_¿¢2Tò∫Ç*\S¡≈—<.Nµ/∏8ößXL34‚BπÇF=ªû‚x¶|`T˛›tÓ\Õ∞ç£±î<A,©\QlO(^"éÈé8°ÿ˜πúÏ˜Çß“˜$IÇÚ,‰3‰y»3‰ÀO¯S‹÷Ä^ÉP∏\™±$,¯	ØÅõ	bØAf„5»\=É∆%ãîÍÒîˆzå◊∆sè°7XBã⁄D˝ÇtOö2èYF"&˛\)Ëµ¡_Jz∆1qñË)'ƒÕ«)apäŒ“ÿ´Ë,ÖΩäÓŒÄg|±Ó*&LLº§{ ∑∏ ΩËôp¬É[öS¯î9˙§ƒﬂø±Êƒ˜¨Eìñ¡OZ?ÈIìéÉüt¸§”‡'≠Éü4yHÉèæh˜¯<¯LˆÚOûÅ>√o}fƒWü˘’gFüôIôâÉœL|f“‡33>3≥‡3£Éœå	>3Yô…ÉœÃ2¯Ã¡g>ÀDY&Éœ≤…ıÕ¸D 3ˆ:Às◊πIÈ«∞Ä}ucØì˙ÿ±Àˇ¸à˛Sê=—?ÈÃØ
 endstream
 endobj
-45 0 obj
+43 0 obj
 [ 817.8 766.7 306.7 408.9 408.9 511.1 766.7 306.7 357.8 306.7 511.1 511.1 511.1 511.1 511.1 511.1 511.1 511.1 511.1 511.1 511.1 306.7 306.7 306.7 766.7 511.1 511.1 766.7 743.3 703.9 715.6 755 678.3 652.8 773.6 743.3 385.6 525 768.9 627.2 896.7 743.3 766.7 678.3 766.7 729.4 562.2 715.6 743.3 743.3 998.9 743.3 743.3 613.3 306.7 514.4 306.7 511.1 306.7 306.7 511.1 460 460 511.1 460 306.7 460 511.1 306.7 306.7 460 255.6 817.8 562.2 511.1 511.1 460 421.7 408.9 332.2 536.7 460 664.4 463.9 485.6 408.9 511.1 1022.2 ]
 endobj
-46 0 obj
+44 0 obj
 <<
 /BaseFont /MRRPUK+SFRM1095
-/Encoding 47 0 R
+/Encoding 45 0 R
 /FirstChar 136
-/FontDescriptor 48 0 R
+/FontDescriptor 46 0 R
 /LastChar 136
 /Subtype /Type1
-/ToUnicode 50 0 R
+/ToUnicode 48 0 R
 /Type /Font
-/Widths 51 0 R
+/Widths 49 0 R
 >>
 endobj
-47 0 obj
+45 0 obj
 <<
 /Differences [ 136 /bullet ]
 /Type /Encoding
 >>
 endobj
-48 0 obj
+46 0 obj
 <<
 /Ascent 0
 /CapHeight 0
@@ -1202,7 +1002,7 @@ endobj
 /Descent 0
 /Flags 4
 /FontBBox [ -188 -320 1445 942 ]
-/FontFile 49 0 R
+/FontFile 47 0 R
 /FontName /MRRPUK+SFRM1095
 /ItalicAngle 0
 /StemV 50
@@ -1210,7 +1010,7 @@ endobj
 /XHeight 430
 >>
 endobj
-49 0 obj
+47 0 obj
 <<
 /Filter /FlateDecode
 /Length1 721
@@ -1254,7 +1054,7 @@ O≠b=Œ¬G˙Û≈û∑õ›ÓÎrû©Ãä≠k7È ≥ ©=–IGÀ›†‹cÌë˙¶ØÎ},Enç∂I”+≠KÇßΩ‚Ò^s=Ê[ˆ}òræ∫ 2
 Á2†J,B*Kn> 3˜£º‰ëÜZà-áZÇS–GFJˆˇıS›
 endstream
 endobj
-50 0 obj
+48 0 obj
 <<
 /Filter /FlateDecode
 /Length 720
@@ -1264,23 +1064,23 @@ xú}TMo£0ΩÛ+ºáJÌÅ∆6Ñò*äƒßî√∂US≠ˆöÇ”Ej 9ÙﬂØﬂIV´™–c¸f¸ÊŸÃÕèÁùü‘›õıÉ{)^ÏÿùÜ ˙Ÿœ}
 ò˚HJ‡îsâü1?Œ©ï8¨4chV<ãr¬+äª4á∞ä°G≈å—¥*ØÕ:‘àk÷©°Y≥'⁄4Ï–ZŒ8NπÏä∆æökÜ»¿—ÅÜ}AŒπ®á˛ê‚äÍáîªÃ–„r≈Ò>‹Ô2gLúÇ{Q¿%„¿·Ëˇ#‚Drçd·ßQWœçæûÖ	ÿ\%úÅâÿ_Ë0Ï)ﬂ1√◊˝ˆTboì\Ω3ÈıÇÚã}7|~	tõÇ1<2Ï]ÇΩb>◊u‚ê˜Öæòı$Ë?û=BÕòı®ÛJ©È)Ùßƒß^‚ŸwúYLñ≈ŸG˛m¯åúq¬|:˚tﬁ“îœ˛¶≥~ÛàrsK∆Âj˛kË/¡çôtô’i‹P°¡EC„°iÌe∂ı]è,zh(ûG3æûJÔ/QÙå¯
 endstream
 endobj
-51 0 obj
+49 0 obj
 [ 497.2 ]
 endobj
-52 0 obj
+50 0 obj
 <<
 /BaseFont /MULJMX+SFRM1000
-/Encoding 47 0 R
+/Encoding 45 0 R
 /FirstChar 136
-/FontDescriptor 53 0 R
+/FontDescriptor 51 0 R
 /LastChar 136
 /Subtype /Type1
-/ToUnicode 55 0 R
+/ToUnicode 53 0 R
 /Type /Font
-/Widths 56 0 R
+/Widths 54 0 R
 >>
 endobj
-53 0 obj
+51 0 obj
 <<
 /Ascent 0
 /CapHeight 0
@@ -1288,7 +1088,7 @@ endobj
 /Descent 0
 /Flags 4
 /FontBBox [ -189 -321 1456 937 ]
-/FontFile 54 0 R
+/FontFile 52 0 R
 /FontName /MULJMX+SFRM1000
 /ItalicAngle 0
 /StemV 50
@@ -1296,7 +1096,7 @@ endobj
 /XHeight 430
 >>
 endobj
-54 0 obj
+52 0 obj
 <<
 /Filter /FlateDecode
 /Length1 721
@@ -1329,7 +1129,7 @@ o	ÙY	çÅ∆{∑Õië≠ˆgKøX˜ ¨ô/(ÿ˚˝l‰øoŒkÌ}‰Ü∆ (V∫{"πB-«XOﬁÒ⁄˘îŒû˝ïuZjµu”òﬂ‹
 ]®Ø~:e¬!=à0˘¡œiŸº‡±±]†≤ÎPò‡…EÙÀf-|—ù∆6%˝~øàR«)Ã'Æµ¶ﬂryhz`ì±v,ÅÔz5Øb˙pÏh—µ˝1Ø[¶È≥Ù$æ1 ™Ã{‹¬JbÅò~ﬁ‘øƒ≈ƒs´;Ó _<9|9t©´*∞ ùÜ„ù˚Xå|<hjÁŒ<˙BÁA@T∞¥œ*cP2qTÑÁz*Cß≤°⁄*X≤«ŸK¥ùdDø.}ÔËG|ˇ*≥f•Ë[ß|Ôê<ÿÇ0œÒ1è•™√”ö≥xZì¶X‘‚Ñç˚Ñ≈¢¬…5¸ÉñÖ˝ÿ⁄ß>∫Jy~¨Ôòé<C’»5 G5ÑX0a ≤0Ω–ê"ãˆovœé)∞ÍÙhò4?©ù™b˛Z7nQR®9_œ¥>>¸M€©^æL(Õ›°ï£÷£ìÂºKîÿH⁄™©•é´zìƒ‘¥Ò‚ÅDôj˚¯tÛÄ¬≥∏±ﬁòy¬ÃÏ&m=¶t9¢©Û˘+ñr„âÈ[¬l±ÉÒS3ŒÑÙQÍD°gy+3f^x_´˝hi‘ﬁ†ÀdÈdî≠3Ù¢≠ö57hm¢Oä⁄⁄ª;=»˛õ÷◊F÷”!}Í∂7;ññµÌ\+ï9n"jqK5Tó§ı´„…ÁÅÅæÁ?…Í’»"≈(∆lúÔàÜ,Aô]ÿDn,ïöíø,fhÈaÇê¶P•≠)°®Feá¨§∫Ë…ª3èo±™õ5—2»i@{;H8dgø%çÃˆ®ìØlo	VøÈ„‘¡⁄U√úﬁ{‚#gÇ„ñˆ—Zê˙Óﬂ#KÕ—¢áŒ2f}ı{U†Z≥I¶›¥àzEW1©M;7I^≥_wÛ±õç^√1ÎÚÑc≈ê=Â’ˇ ‚Ù!m
 endstream
 endobj
-55 0 obj
+53 0 obj
 <<
 /Filter /FlateDecode
 /Length 719
@@ -1341,252 +1141,72 @@ xú}TMo£0ΩÛ+ºáJÌÅ∆6Ñò*äƒßî√∂US≠ˆöÇ”Ej 9ÙﬂØﬂIV´™–c¸f¸ÊŸÃÕèÁùü‘›õıÉ{)^ÏÿùÜ ˙Ÿœ}
 ∆»∞w	ˆä˘\‘âCﬁ˙b÷ì†ˇxˆ5c÷†fÃw(•:§ß–Kúüzâgﬂqf1iXg˘∑·3Np∆	ÛÈÏ”y/hHS>W¯õŒ˙¡œ# Õ¡/ó´˘Ø°øˇ5f“erTßapCÖ	åá¶µóŸ÷w=≤Ë°°xÕ¯z*ΩøÓ°å≤
 endstream
 endobj
-56 0 obj
+54 0 obj
 [ 499.9 ]
 endobj
-57 0 obj
-<<
-/D [ 6 0 R /XYZ 35 771.4 null ]
->>
-endobj
-58 0 obj
-<<
-/D [ 6 0 R /XYZ 36 701.462 null ]
->>
-endobj
-59 0 obj
-<<
-/D [ 6 0 R /XYZ 36 585.89 null ]
->>
-endobj
-60 0 obj
-<<
-/D [ 6 0 R /XYZ 36 467.275 null ]
->>
-endobj
-61 0 obj
-<<
-/D [ 6 0 R /XYZ 36 222.017 null ]
->>
-endobj
-62 0 obj
-<<
-/Limits [ (section\0565) (section\0565) ]
-/Names [ (section\0565) 63 0 R ]
->>
-endobj
-63 0 obj
-<<
-/D [ 6 0 R /XYZ 36 143.698 null ]
->>
-endobj
-64 0 obj
-<<
-/D [ 6 0 R /Fit ]
-/S /GoTo
->>
-endobj
-65 0 obj
-<<
-/Count 5
-/First 66 0 R
-/Last 70 0 R
-/Type /Outlines
->>
-endobj
-66 0 obj
-<<
-/Next 67 0 R
-/A 71 0 R
-/Parent 65 0 R
-/Title 72 0 R
->>
-endobj
-67 0 obj
-<<
-/Next 68 0 R
-/Prev 66 0 R
-/A 73 0 R
-/Parent 65 0 R
-/Title 74 0 R
->>
-endobj
-68 0 obj
-<<
-/Next 69 0 R
-/A 75 0 R
-/Parent 65 0 R
-/Prev 67 0 R
-/Title 76 0 R
->>
-endobj
-69 0 obj
-<<
-/Next 70 0 R
-/A 77 0 R
-/Parent 65 0 R
-/Prev 68 0 R
-/Title 78 0 R
->>
-endobj
-70 0 obj
-<<
-/A 79 0 R
-/Parent 65 0 R
-/Prev 69 0 R
-/Title 80 0 R
->>
-endobj
-71 0 obj
-<<
-/D (section\0561)
-/S /GoTo
->>
-endobj
-72 0 obj
-(\376\377\000E\000d\000u\000c\000a\000t\000i\000o\000n)
-endobj
-73 0 obj
-<<
-/D (section\0562)
-/S /GoTo
->>
-endobj
-74 0 obj
-(\376\377\000E\000x\000p\000e\000r\000i\000e\000n\000c\000e)
-endobj
-75 0 obj
-<<
-/D (section\0563)
-/S /GoTo
->>
-endobj
-76 0 obj
-(\376\377\000P\000r\000o\000j\000e\000c\000t\000s)
-endobj
-77 0 obj
-<<
-/D (section\0564)
-/S /GoTo
->>
-endobj
-78 0 obj
-(\376\377\000L\000e\000a\000d\000e\000r\000s\000h\000i\000p\000 \000\046\000 \000A\000c\000h\000i\000e\000v\000e\000m\000e\000n\000t\000s)
-endobj
-79 0 obj
-<<
-/D (section\0565)
-/S /GoTo
->>
-endobj
-80 0 obj
-(\376\377\000T\000e\000c\000h\000n\000i\000c\000a\000l\000 \000S\000k\000i\000l\000l\000s)
-endobj
-81 0 obj
-<<
-/Author ()
-/CreationDate (D\07220260715112911Z)
-/Creator (LaTeX with hyperref)
-/Keywords ()
-/ModDate (D\07220260715112911Z)
-/PTEX.Fullbanner (This is pdfTeX\054 Version 3\056141592653\0552\0566\0551\05640\05627 \050TeX Live 2025\051 kpathsea version 6\0564\0561)
-/Producer (pdfTeX\0551\05640\05627)
-/Subject ()
-/Title ()
-/Trapped /False
->>
-endobj
 xref
-0 82
+0 55
 0000000000 65535 f 
 0000000015 00000 n 
-0000000137 00000 n 
-0000000171 00000 n 
-0000000257 00000 n 
-0000000459 00000 n 
-0000000512 00000 n 
-0000000707 00000 n 
-0000000915 00000 n 
-0000001152 00000 n 
-0000001369 00000 n 
-0000001604 00000 n 
-0000001837 00000 n 
-0000002062 00000 n 
-0000002301 00000 n 
-0000002546 00000 n 
-0000002796 00000 n 
-0000003018 00000 n 
-0000003251 00000 n 
-0000012190 00000 n 
-0000012250 00000 n 
-0000012392 00000 n 
-0000012550 00000 n 
-0000013170 00000 n 
-0000035753 00000 n 
-0000036566 00000 n 
-0000037193 00000 n 
-0000037353 00000 n 
-0000037711 00000 n 
-0000050392 00000 n 
-0000051176 00000 n 
-0000051695 00000 n 
-0000051855 00000 n 
-0000052082 00000 n 
-0000059045 00000 n 
-0000060018 00000 n 
-0000060044 00000 n 
-0000060203 00000 n 
-0000060698 00000 n 
-0000078448 00000 n 
-0000079263 00000 n 
-0000079747 00000 n 
-0000079906 00000 n 
-0000080448 00000 n 
-0000098723 00000 n 
-0000099546 00000 n 
-0000100077 00000 n 
-0000100256 00000 n 
-0000100323 00000 n 
-0000100547 00000 n 
-0000108157 00000 n 
-0000108950 00000 n 
-0000108976 00000 n 
-0000109155 00000 n 
-0000109379 00000 n 
-0000114755 00000 n 
-0000115547 00000 n 
-0000115573 00000 n 
-0000115627 00000 n 
-0000115683 00000 n 
-0000115738 00000 n 
-0000115794 00000 n 
-0000115850 00000 n 
-0000115947 00000 n 
-0000116003 00000 n 
-0000116052 00000 n 
-0000116126 00000 n 
-0000116200 00000 n 
-0000116287 00000 n 
-0000116374 00000 n 
-0000116461 00000 n 
-0000116535 00000 n 
-0000116584 00000 n 
-0000116656 00000 n 
-0000116705 00000 n 
-0000116782 00000 n 
-0000116831 00000 n 
-0000116898 00000 n 
-0000116947 00000 n 
-0000117102 00000 n 
-0000117151 00000 n 
-0000117258 00000 n 
+0000000378 00000 n 
+0000000437 00000 n 
+0000000486 00000 n 
+0000000843 00000 n 
+0000001051 00000 n 
+0000001288 00000 n 
+0000001505 00000 n 
+0000001739 00000 n 
+0000001971 00000 n 
+0000002196 00000 n 
+0000002435 00000 n 
+0000002680 00000 n 
+0000002930 00000 n 
+0000003152 00000 n 
+0000003385 00000 n 
+0000011084 00000 n 
+0000011192 00000 n 
+0000011305 00000 n 
+0000011463 00000 n 
+0000012083 00000 n 
+0000034666 00000 n 
+0000035479 00000 n 
+0000036106 00000 n 
+0000036266 00000 n 
+0000036624 00000 n 
+0000049305 00000 n 
+0000050089 00000 n 
+0000050608 00000 n 
+0000050768 00000 n 
+0000050995 00000 n 
+0000057958 00000 n 
+0000058931 00000 n 
+0000058957 00000 n 
+0000059116 00000 n 
+0000059611 00000 n 
+0000077361 00000 n 
+0000078176 00000 n 
+0000078660 00000 n 
+0000078819 00000 n 
+0000079361 00000 n 
+0000097636 00000 n 
+0000098459 00000 n 
+0000098990 00000 n 
+0000099169 00000 n 
+0000099236 00000 n 
+0000099460 00000 n 
+0000107070 00000 n 
+0000107863 00000 n 
+0000107889 00000 n 
+0000108068 00000 n 
+0000108292 00000 n 
+0000113668 00000 n 
+0000114460 00000 n 
 trailer
 <<
-/Size 82
-/Root 1 0 R
-/Info 81 0 R
-/ID [ <1266e5bef1da6b0e7a546e13ef1dd0aa> <72bb9775fa259540c4bd298dac50e07d> ]
+/Size 55
+/Root 3 0 R
+/Info 1 0 R
 >>
 startxref
-117617
+114486
 %%EOF

@@ -7,10 +7,10 @@ export const personalInfo = {
   github: 'https://github.com/SatyamSrivastav07',
   linkedin: '', // TODO: add the final LinkedIn profile URL.
   leetcode: '', // TODO: add the final LeetCode profile URL.
-  resume: '/resume/Satyam-Srivastav-Resume.pdf', // TODO: place the supplied resume PDF at this path.
+  resume: '/resume/Satyam-Srivastav-Resume.pdf',
 };
 
-export const roles = ['Full Stack Developer', 'MERN Stack Developer', 'Backend-Focused Engineer', 'React.js Developer', 'Problem Solver', 'Football Team Captain'];
+export const roles = ['Full Stack Developer', 'MERN Stack Developer', 'React.js Developer', 'Problem Solver', 'Football Enthusiast', 'Tech Explorer'];
 
 export const navItems = [
   ['Home', 'home'], ['About', 'about'], ['Experience', 'experience'], ['Projects', 'projects'],
@@ -54,7 +54,7 @@ export const engineeringModules = [
 export const education = [
   { place: 'KIET Group of Institutions', location: 'Ghaziabad, Uttar Pradesh', program: 'B.Tech in Computer Science and Engineering', period: '2022 — 2026', result: 'CGPA 7.6' },
   { place: 'Saraswati Vidya Mandir', location: 'Lakhimpur Kheri', program: 'Class XII', period: '2021', result: '82%' },
-  { place: 'Saraswati Vidya Mandir', location: 'Lakhimpur Kheri', program: 'Class X', period: '2019', result: '92.5%' },
+  { place: 'Saraswati Vidya Mandir', location: 'Basti', program: 'Class X', period: '2019', result: '92.5%' },
 ];
 
 export const exploring = ['Advanced backend development', 'System design', 'Scalable APIs', 'Database optimization', 'AI & Generative AI integrations', 'React & Node.js architecture', 'Real-time applications', 'Production engineering'];

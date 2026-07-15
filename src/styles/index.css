@@ -55,3 +55,38 @@ html,body{overflow-x:clip}
   .section-title .eyebrow{font-size:12px}
   .stats-section article>span{font-size:12px}
 }
+
+/* Real portfolio imagery with CSS mockup fallback. */
+.project-screenshot{height:310px;background:#05080d;overflow:hidden}
+.project-screenshot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
+.modal-hero .project-screenshot{height:245px}
+.modal-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:60px}
+.modal-gallery figure,.football-gallery figure,.profile-card{margin:0;overflow:hidden;border:1px solid var(--line);background:#080e17}
+.modal-gallery figure{border-radius:14px}
+.modal-gallery img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top center}
+.modal-gallery figcaption,.football-gallery figcaption{padding:12px 14px;color:#9aabba;font:10px 'JetBrains Mono';text-transform:uppercase;letter-spacing:.08em}
+.about-aside{display:flex;flex-direction:column;align-items:flex-start;gap:26px}
+.profile-card{width:min(220px,100%);border-radius:18px;position:sticky;top:110px}
+.profile-card img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center top}
+.profile-card figcaption{padding:15px;font:600 14px 'Space Grotesk'}
+.profile-card figcaption span{display:block;margin-top:5px;color:#8190a2;font:9px 'JetBrains Mono';text-transform:uppercase;letter-spacing:.1em}
+.football-gallery{display:grid;grid-template-columns:1.35fr 1fr .72fr;gap:14px;margin-top:70px;position:relative}
+.football-gallery figure{border-color:rgba(65,230,210,.16);border-radius:16px;background:rgba(5,15,18,.72)}
+.football-gallery img{display:block;width:100%;height:300px;object-fit:cover}
+.football-gallery figure:last-child img{object-position:center 30%}
+@media(max-width:700px){
+  .about-aside{gap:18px}.about-index{display:block}.profile-card{position:static;width:170px}
+  .modal-gallery{grid-template-columns:1fr;margin-top:35px}
+  .project-screenshot{height:230px}.modal-hero .project-screenshot{height:220px}
+  .football-gallery{grid-template-columns:1fr 1fr;margin-top:45px}.football-gallery .football-team{grid-column:1/-1}
+  .football-gallery img{height:220px}.football-gallery figure:last-child img{object-position:center 25%}
+}
+@media(max-width:420px){.football-gallery{grid-template-columns:1fr}.football-gallery .football-team{grid-column:auto}.football-gallery img{height:230px}}
+
+/* Keep project case studies independently scrollable while page scroll is locked. */
+.modal-backdrop{overflow:hidden;display:grid;align-items:start}
+.project-modal{max-height:calc(100dvh - 70px);overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-gutter:stable}
+.project-modal::-webkit-scrollbar{width:8px}
+.project-modal::-webkit-scrollbar-thumb{background:#334256;border-radius:99px}
+.project-modal::-webkit-scrollbar-track{background:transparent}
+@media(max-width:700px){.project-modal{max-height:calc(100dvh - 20px)}}

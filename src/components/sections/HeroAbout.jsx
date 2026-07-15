@@ -4,6 +4,7 @@ import { Suspense, lazy, useEffect, useState } from 'react';
 import { personalInfo, roles, stats } from '../../data/portfolioData';
 import { useMediaQuery } from '../../hooks/useMediaQuery';
 import { Counter, MagneticButton, SectionTitle } from '../common/UI';
+import profilePhoto from '../../assets/images/profile/satyam-profile.jpg';
 
 const HeroScene = lazy(() => import('../animations/HeroScene'));
 
@@ -40,7 +41,7 @@ export function AboutStats() {
   return <>
     <section id="about" className="content-section section-shell about-section">
       <SectionTitle eyebrow="01 · Engineering mindset" title="Engineering ideas into real products." />
-      <div className="about-layout"><div className="about-index">ABOUT / 01</div><div className="about-copy">
+      <div className="about-layout"><div className="about-aside"><div className="about-index">ABOUT / 01</div><figure className="profile-card"><img src={profilePhoto} alt="Satyam Srivastav" loading="lazy" decoding="async"/><figcaption>Satyam Srivastav <span>Software Engineer</span></figcaption></figure></div><div className="about-copy">
         <motion.p initial={{opacity:0,y:24}} whileInView={{opacity:1,y:0}} viewport={{once:true}}>I am a 2026 Computer Science and Engineering graduate from KIET Group of Institutions. My primary stack includes <strong>React.js, Node.js, Express.js and MongoDB.</strong> I enjoy working across frontend and backend systems—from reusable interfaces to authentication, REST APIs, payment integrations, database models and deployment workflows.</motion.p>
         <motion.p initial={{opacity:0,y:24}} whileInView={{opacity:1,y:0}} viewport={{once:true}}>My approach is implementation-first. I learn by applying concepts to real projects, debugging practical issues and improving systems incrementally. Alongside development, I have solved <strong>more than 1300 DSA problems</strong> and continue to strengthen backend engineering and system design.</motion.p>
         <motion.p initial={{opacity:0,y:24}} whileInView={{opacity:1,y:0}} viewport={{once:true}}>Outside software, football has shaped my leadership, discipline and decision-making. I served as <strong>Captain of the FC KIET Football Team</strong> and represented the institution in multiple competitions.</motion.p>
