@@ -20,7 +20,7 @@ export const projects = [
       { src: mealmintHome, alt: 'MealMint food delivery home page', label: 'Home page' },
       { src: mealmintMenu, alt: 'MealMint food menu and ordering interface', label: 'Menu experience' },
     ],
-    github: 'https://github.com/SatyamSrivastav07/Food-Delivery', live: '',
+    github: 'https://github.com/SatyamSrivastav07/Food-Delivery', live: 'https://food-delivery-2kg37n64f-satyamsricr07-8839s-projects.vercel.app/',
   },
   {
     id: 'ai-interview', index: '02', title: 'AI Interview Platform', subtitle: 'Preparation & Self-Assessment', accent: '#9f8cff',
@@ -53,6 +53,6 @@ export const projects = [
       { src: footstreamHome, alt: 'FootStream public football platform home page', label: 'Public platform' },
       { src: footstreamLive, alt: 'FootStream live match administration interface', label: 'Live match operations' },
     ],
-    github: 'https://github.com/SatyamSrivastav07/footstream', live: '',
+    github: 'https://github.com/SatyamSrivastav07/footstream', live: 'https://footstream-eta.vercel.app/',
   },
 ];

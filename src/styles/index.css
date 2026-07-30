@@ -90,3 +90,8 @@ html,body{overflow-x:clip}
 .project-modal::-webkit-scrollbar-thumb{background:#334256;border-radius:99px}
 .project-modal::-webkit-scrollbar-track{background:transparent}
 @media(max-width:700px){.project-modal{max-height:calc(100dvh - 20px)}}
+
+.dsa-profile-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.dsa-profile-links a{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid var(--line);border-radius:999px;color:#b6c3d1;font-size:12px;transition:border-color .2s,color .2s,transform .2s}
+.dsa-profile-links a:hover{border-color:var(--cyan);color:var(--cyan);transform:translateY(-2px)}
+.dsa-profile-links svg{width:14px;height:14px}

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { ArrowDown, Github, Mail, MapPin, Radio } from 'lucide-react';
+import { ArrowDown, Github, Linkedin, Mail, MapPin, Radio } from 'lucide-react';
 import { Suspense, lazy, useEffect, useState } from 'react';
 import { personalInfo, roles, stats } from '../../data/portfolioData';
 import { useMediaQuery } from '../../hooks/useMediaQuery';
@@ -25,7 +25,7 @@ export function Hero() {
       <div className="hero-role"><span>I work as a</span> <RoleCycle /></div>
       <motion.p initial={{opacity:0,y:24}} animate={{opacity:1,y:0}} transition={{delay:.9}}>Software Engineer building scalable, practical and user-focused digital products. I turn complex ideas into maintainable React, Node.js and MongoDB systems.</motion.p>
       <motion.div className="hero-actions" initial={{opacity:0,y:20}} animate={{opacity:1,y:0}} transition={{delay:1.05}}><MagneticButton href="#projects">Explore my work <ArrowDown size={16}/></MagneticButton><MagneticButton href={personalInfo.resume} download variant="secondary">Download resume</MagneticButton><a className="text-link" href="#contact">Contact me <span>↗</span></a></motion.div>
-      <motion.div className="hero-social" initial={{opacity:0}} animate={{opacity:1}} transition={{delay:1.15}}><span>Connect</span><a href={personalInfo.github} target="_blank" rel="noreferrer" aria-label="GitHub" data-cursor="Open"><Github size={18}/></a><a href={`mailto:${personalInfo.email}`} aria-label="Email"><Mail size={18}/></a></motion.div>
+      <motion.div className="hero-social" initial={{opacity:0}} animate={{opacity:1}} transition={{delay:1.15}}><span>Connect</span><a href={personalInfo.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" data-cursor="Open"><Github size={18}/></a><a href={personalInfo.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" data-cursor="Open"><Linkedin size={18}/></a><a href={`mailto:${personalInfo.email}`} aria-label="Email"><Mail size={18}/></a></motion.div>
     </div>
     <motion.aside className="status-panel" initial={{opacity:0,x:35}} animate={{opacity:1,x:0}} transition={{delay:1,duration:.7}}>
       <div className="terminal-head"><span><i/><i/><i/></span><small>developer.js</small></div>

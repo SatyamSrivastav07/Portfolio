@@ -5,8 +5,9 @@ export const personalInfo = {
   phone: '+91-7268999602',
   location: 'India',
   github: 'https://github.com/SatyamSrivastav07',
-  linkedin: '', // TODO: add the final LinkedIn profile URL.
-  leetcode: '', // TODO: add the final LeetCode profile URL.
+  linkedin: 'https://www.linkedin.com/in/satyam-srivastav07/',
+  leetcode: 'https://leetcode.com/u/satyam_code_wins/',
+  codechef: 'https://www.codechef.com/users/satyamsricr07',
   resume: '/resume/Satyam-Srivastav-Resume.pdf',
 };
 
