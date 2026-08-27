@@ -20,7 +20,7 @@ export const navItems = [
 
 export const stats = [
   { value: 1300, suffix: '+', label: 'DSA problems solved' },
-  { value: 3, suffix: '+', label: 'Major full stack projects' },
+  { value: 4, suffix: '+', label: 'Major full stack projects' },
   { value: 1, suffix: '', label: 'Frontend internship' },
   { value: 3, suffix: '+', label: 'Years learning development' },
   { value: 1, suffix: '', label: 'Hackathon win' },

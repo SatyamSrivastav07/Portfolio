@@ -4,6 +4,10 @@ import aiInterviewLogin from '../assets/images/projects/ai-interview/ai-intervie
 import aiInterviewDashboard from '../assets/images/projects/ai-interview/ai-interview-dashboard.png';
 import footstreamHome from '../assets/images/projects/footstream/footstream-login.png';
 import footstreamLive from '../assets/images/projects/footstream/footstream-live-match.png';
+import inboxDashboard from '../assets/images/projects/inbox-copilot/inbox-dashboard.png';
+import inboxTasks from '../assets/images/projects/inbox-copilot/task-center.png';
+import inboxAssistant from '../assets/images/projects/inbox-copilot/ai-assistant.png';
+import inboxConnect from '../assets/images/projects/inbox-copilot/gmail-connect.png';
 
 export const projects = [
   {
@@ -40,7 +44,7 @@ export const projects = [
     github: 'https://github.com/SatyamSrivastav07/AI-Interview-Platform', live: 'https://ai-interview-platform-seven-zeta.vercel.app/login',
   },
   {
-    id: 'footstream', index: '03', title: 'FootStream', subtitle: 'Live Football Operations Platform', status: 'Ongoing', accent: '#41e6d2',
+    id: 'footstream', index: '03', title: 'FootStream', subtitle: 'Live Football Operations Platform', accent: '#41e6d2',
     description: 'A football management and public match platform for fixtures, squads, live events, results, streams and tournament data.',
     problem: 'Keep complex live match state accurate for admins and viewers while every goal, card, substitution, timer transition, and undo changes multiple connected records.',
     features: ['Super Admin & Team Admin roles', 'HTTP-only cookie auth', 'Squad & lineup management', 'Match lifecycle & live timer', 'Goals, cards & substitutions', 'Undo last event', 'Socket.IO updates', 'Public live pages & streams'],
@@ -54,5 +58,24 @@ export const projects = [
       { src: footstreamLive, alt: 'FootStream live match administration interface', label: 'Live match operations' },
     ],
     github: 'https://github.com/SatyamSrivastav07/footstream', live: 'https://footstream-eta.vercel.app/',
+  },
+  {
+    id: 'inbox-copilot', index: '04', title: 'AI Inbox Copilot', subtitle: 'Grounded Gmail Intelligence Workspace', accent: '#7b72ff',
+    description: 'A full-stack GenAI workspace that turns authorized Gmail messages into summaries, priorities, tasks, meetings, grounded inbox answers and human-approved reply drafts.',
+    note: 'Gmail access is user-authorized, data is isolated per user, and a reply is sent only after explicit user approval.',
+    problem: 'Important actions, deadlines and conversations are easily buried inside a busy inbox. The product needed to extract structured next steps while keeping AI answers grounded in the user’s own email evidence.',
+    features: ['Google sign-in & Gmail OAuth', 'Recent inbox synchronization', 'AI summaries & priorities', 'Task & meeting extraction', 'Dashboard & inbox views', 'Semantic email search', 'RAG-based inbox assistant', 'Editable approved reply drafts', 'Light & dark themes', 'Account data controls'],
+    tech: ['React', 'Vite', 'Tailwind CSS', 'Python', 'FastAPI', 'PostgreSQL', 'Mistral AI', 'LangChain', 'Chroma', 'Google OAuth', 'Gmail API', 'Redis', 'Celery'],
+    architecture: 'A Vercel-hosted React client calls a FastAPI service through a same-origin API rewrite. Gmail OAuth authorizes message access, Mistral analyses email content, PostgreSQL stores user-scoped structured records, and Chroma provides semantic retrieval for grounded RAG answers.',
+    highlight: 'Separated deterministic inbox facts from semantic reasoning: PostgreSQL handles precise counts, deadlines and task state, while Chroma retrieval supplies relevant email evidence to the AI assistant—reducing unsupported answers.',
+    challenges: ['User-scoped OAuth and session security', 'Encrypted Gmail credential storage', 'Reliable structured AI extraction', 'Grounded semantic retrieval', 'Duplicate-safe email synchronization', 'Explicit approval before sending replies'],
+    future: ['Google OAuth production verification', 'Hosted vector infrastructure', 'Durable worker autoscaling', 'Production observability', 'Higher-volume synchronization'],
+    images: [
+      { src: inboxDashboard, alt: 'AI Inbox Copilot dashboard with email, task and priority summaries', label: 'Intelligence dashboard' },
+      { src: inboxTasks, alt: 'AI Inbox Copilot task center with extracted actions and deadlines', label: 'Action center' },
+      { src: inboxAssistant, alt: 'AI Inbox Copilot grounded inbox assistant and semantic search', label: 'Grounded AI assistant' },
+      { src: inboxConnect, alt: 'AI Inbox Copilot Gmail authorization landing page', label: 'Secure Gmail connection' },
+    ],
+    github: 'https://github.com/SatyamSrivastav07/InboxCopilot', live: 'https://inbox-copilot-woad.vercel.app/',
   },
 ];

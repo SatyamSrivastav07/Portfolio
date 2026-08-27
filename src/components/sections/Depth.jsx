@@ -24,7 +24,7 @@ export function Skills() {
   return <section id="skills" className="content-section section-shell skills-section">
     <SectionTitle eyebrow="05 · Technical toolkit" title="A connected skills ecosystem." copy="Tools selected by the problem—not displayed as arbitrary percentage scores."/>
     <div className="skills-console">
-      <div className="skills-core"><span>SS</span><small>FULL STACK<br/>ENGINEERING</small>{categories.map((category,index)=><i key={category} style={{transform:`rotate(${index*60}deg) translateX(92px)`}}/>)}</div>
+      <div className="skills-core"><span>SS</span><small>FULL STACK + AI<br/>ENGINEERING</small>{categories.map((category,index)=><i key={category} style={{transform:`rotate(${index*(360/categories.length)}deg) translateX(92px)`}}/>)}</div>
       <div className="skill-groups">{categories.map((category,index)=><motion.article key={category} initial={{opacity:0,y:28}} whileInView={{opacity:1,y:0}} viewport={{once:true}} transition={{delay:index*.05}}><header><span>0{index+1}</span><h3>{category}</h3></header><div>{skillGroups[category].map(skill=><motion.i key={skill} whileHover={{y:-3,scale:1.03}} tabIndex="0">{skill}</motion.i>)}</div></motion.article>)}</div>
     </div>
   </section>;
