@@ -9,8 +9,9 @@ A production-oriented, animated personal portfolio built to communicate Satyam's
 - Lightweight React Three Fiber wireframe scene on capable desktops
 - Cursor spotlight, magnetic buttons, custom cursor, and hover-reactive cards
 - Complete experience, projects, engineering, skills, DSA, leadership, education, learning, and contact story
-- Three accessible project case studies with focus trapping, Escape close, and scroll locking
-- CSS project browser mockups that require no external imagery
+- Four accessible project case studies with focus trapping, Escape close, and internal modal scrolling
+- Real project screenshots with CSS browser mockup fallbacks
+- Installable PWA with branded icons, standalone display mode, app shortcuts, and offline navigation fallback
 - Expandable football achievement wall
 - Validated contact form that safely prepares a mail-client message without secrets
 - Responsive behavior, reduced motion, keyboard navigation, structured data, robots, and sitemap
@@ -59,6 +60,11 @@ src/
 ├── styles/           # Global visual system and responsive design
 ├── App.jsx
 └── main.jsx
+public/
+├── icons/             # PWA and Apple touch icons
+├── resume/            # Downloadable resume
+├── manifest.webmanifest
+└── sw.js              # Offline/runtime cache service worker
 ~~~
 
 ## Customization
@@ -82,12 +88,26 @@ src/assets/images/profile/
 src/assets/images/projects/mealmint/
 src/assets/images/projects/ai-interview/
 src/assets/images/projects/footstream/
+src/assets/images/projects/inbox-copilot/
 src/assets/images/football/
 ~~~
 
 The current CSS mockups ensure missing screenshots never produce broken images. New media should use AVIF or WebP where possible, explicit dimensions, descriptive alt text, and lazy loading.
 
 See `ASSETS.md` for exact recommended filenames and dimensions. LinkedIn and LeetCode URLs are replaced in `src/data/portfolioData.js`; empty values intentionally hide unavailable links.
+
+## Progressive Web App
+
+The production build registers `public/sw.js`, links `public/manifest.webmanifest`, and provides standard plus maskable icons. After the deployed site has been visited once, previously loaded same-origin assets and the application shell remain available offline.
+
+To test installation locally:
+
+~~~bash
+npm run build
+npm run preview
+~~~
+
+Open the HTTPS deployment or local preview in a Chromium browser and use its **Install app** action. Service-worker registration is intentionally disabled during `npm run dev` to prevent development assets from becoming stale.
 
 ## Deploy to Vercel
 
@@ -101,10 +121,6 @@ See `ASSETS.md` for exact recommended filenames and dimensions. LinkedIn and Lee
 
 The 3D scene is lazy-loaded, limited in detail and pixel ratio, and disabled on small screens or with reduced motion. Animation listeners and GSAP contexts are cleaned up. The site provides semantic landmarks, a skip link, visible focus states, labelled controls, accessible errors, touch-safe interactions, and a focus-trapped modal.
 
-## Remaining placeholders
+## Remaining deployment placeholder
 
-- LinkedIn and LeetCode URLs
-- Final production/canonical URL
-- MealMint customer/admin live links
-- FootStream final live link
-- Optional profile, project, and football images
+- Replace canonical, Open Graph, sitemap, and structured-data `example.com` values with the final production domain.
